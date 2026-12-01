@@ -15,3 +15,17 @@ Java Strings, Substring Manipulation, Lexicographical Comparison, and Currency F
 - `String.substring(start, end)` includes `start` and excludes `end`.
 - `String.compareTo()` returns a negative integer if the calling string comes alphabetically before the argument string, and a positive integer if it comes after.
 - Initializing `smallest` and `largest` to the first valid substring (`s.substring(0, k)`) prevents empty-string comparison bugs.
+
+- ## Java String Reverse (Palindrome Check)
+
+### Problem Summary
+Given a lowercase string `A` (at most 50 characters), determine whether it is a palindrome (reads the same forward and backward) and print `Yes` or `No`.
+
+### Approach
+1. Wrap the input string `A` in a `StringBuilder` and call `.reverse().toString()` to create a reversed copy.
+2. Compare the original string and reversed string using `.equals()` (never `==`, which compares object references).
+3. Print `Yes` if they match, otherwise print `No`.
+
+### Complexity
+- **Time Complexity:** $\mathcal{O}(n)$, where $n$ is the length of string `A`.
+- **Space Complexity:** $\mathcal{O}(n)$ to store the reversed string.
