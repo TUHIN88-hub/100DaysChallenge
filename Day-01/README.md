@@ -29,3 +29,22 @@ Given a lowercase string `A` (at most 50 characters), determine whether it is a 
 ### Complexity
 - **Time Complexity:** $\mathcal{O}(n)$, where $n$ is the length of string `A`.
 - **Space Complexity:** $\mathcal{O}(n)$ to store the reversed string.
+
+## Java Anagrams
+
+### Problem Summary
+Given two strings `a` and `b` consisting of English alphabetic characters, determine whether they are case-insensitive anagrams (contain the exact same characters with the same frequencies).
+
+### Constraints
+- $1 \le \text{length}(a), \text{length}(b) \le 50$
+- Comparison is case-insensitive
+
+### Approach
+1. Return `false` immediately if `a.length() != b.length()`.
+2. Normalize both strings to lowercase using `.toLowerCase()`.
+3. Use a 26-element integer frequency array (`int[26]`) to increment counts for characters in `a` and decrement counts for characters in `b`.
+4. Verify that every element in the array equals `0`.
+
+### Complexity
+- **Time Complexity:** $\mathcal{O}(n)$, where $n$ is the length of the strings.
+- **Space Complexity:** $\mathcal{O}(1)$ using a fixed-size 26-element integer array.
