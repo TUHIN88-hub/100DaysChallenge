@@ -48,3 +48,18 @@ Given two strings `a` and `b` consisting of English alphabetic characters, deter
 ### Complexity
 - **Time Complexity:** $\mathcal{O}(n)$, where $n$ is the length of the strings.
 - **Space Complexity:** $\mathcal{O}(1)$ using a fixed-size 26-element integer array.
+
+## Java String Tokens
+
+### Problem Summary
+Given a string `s`, split it into contiguous segments of English alphabetic characters (`[A-Za-z]+`), print the total number of tokens on the first line, and print each token on a new line in order of appearance.
+
+### Approach
+1. Trim leading and trailing whitespace using `s.trim()`.
+2. Handle the edge case where the trimmed string is empty by printing `0` and returning early.
+3. Split the string using the regular expression `"[^A-Za-z]+"` to treat any sequence of non-alphabetic characters (spaces, punctuation, apostrophes) as delimiters.
+4. Print `tokens.length` followed by each token in the resulting array.
+
+### Complexity
+- **Time Complexity:** $\mathcal{O}(n)$, where $n$ is the length of string `s`.
+- **Space Complexity:** $\mathcal{O}(n)$ to store the array of extracted tokens.
