@@ -54,6 +54,21 @@ Given two strings `a` and `b` consisting of English alphabetic characters, deter
 ### Problem Summary
 Given a string `s`, split it into contiguous segments of English alphabetic characters (`[A-Za-z]+`), print the total number of tokens on the first line, and print each token on a new line in order of appearance.
 
+## Pattern Syntax Checker
+
+### Problem Summary
+Given $N$ test cases, each containing a string representing a regular expression pattern, determine whether each pattern has valid regex syntax (`Valid` or `Invalid`).
+
+### Approach
+1. Read the number of test cases $N$ using `Integer.parseInt(in.nextLine())`.
+2. For each pattern string, call `Pattern.compile(pattern)` inside a `try-catch` block.
+3. If `Pattern.compile()` succeeds without throwing an exception, print `Valid`.
+4. Catch `PatternSyntaxException` and print `Invalid` if the regex syntax is malformed.
+5. Decrement `testCases` on each iteration until all test cases are processed.
+
+### Complexity
+- **Time Complexity:** $\mathcal{O}(N \cdot M)$, where $N$ is the number of test cases and $M$ is the length of each regex pattern.
+- **Space Complexity:** $\mathcal{O}(M)$ to compile and store the `Pattern` object per test case.
 ### Approach
 1. Trim leading and trailing whitespace using `s.trim()`.
 2. Handle the edge case where the trimmed string is empty by printing `0` and returning early.
